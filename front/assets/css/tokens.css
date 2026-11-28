@@ -1,0 +1,13 @@
+:root {
+  color-scheme: light;
+  --cream: #f3eee3;
+  --sand: #e9e1d0;
+  --ink: #111111;
+  --orange: #d9541e;
+  --muted-ink: #68645d;
+  --line: rgba(17, 17, 17, 0.16);
+  --serif: "Playfair Display", Georgia, serif;
+  --sans: "Inter", Arial, sans-serif;
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+}

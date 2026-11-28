@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Escribinos y te acompañamos en tu próximo paso.">
+    <meta name="theme-color" content="#f3eee3">
+    <title>Contacto | AUREA Properties</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <script type="module" src="../assets/js/components.js"></script>
+    <script type="module" src="../assets/js/forms.js"></script>
+  </head>
+  <body>
+    <div id="navbar-container"></div>
+
+    <main>
+      <section class="wrap page-header">
+        <div>
+          <p class="eyebrow">Contacto</p>
+          <h1>¿Lo pensamos<br><em>juntos?</em></h1>
+          <p class="lead">Contanos qué estás buscando y un asesor te responde en menos de 24 horas hábiles.</p>
+        </div>
+        
+      </section>
+      <section class="wrap split split-contact">
+        <div>
+          <form class="form-grid" data-success-title="Gracias por escribirnos." data-success-text="Recibimos tu consulta. Te respondemos en menos de 24 horas hábiles.">
+            <label class="field"><span>Nombre *</span><input class="input" type="text" name="nombre" required></label>
+            <label class="field"><span>Email *</span><input class="input" type="email" name="email" required></label>
+            <label class="field"><span>Teléfono</span><input class="input" type="tel" name="tel"></label>
+            <label class="field"><span>Me interesa *</span><select class="input" name="interes" required><option value="" disabled selected>Seleccionar</option><option>Comprar</option><option>Alquilar</option><option>Vender</option><option>Tasar</option><option>Otro</option></select></label>
+            <label class="field full"><span>Mensaje *</span><textarea class="input" name="msg" rows="5" required></textarea></label>
+            <div class="full"><button class="button button-primary" type="submit">Enviar consulta <span aria-hidden="true">↗</span></button></div>
+          </form>
+        </div>
+        <aside class="aside-list">
+          <div><p class="eyebrow">Escribinos</p><a href="mailto:hola@aureaproperties.com">hola@aureaproperties.com</a></div>
+          <div><p class="eyebrow">Llamanos</p><a href="tel:+541100000000">+54 11 0000 0000</a></div>
+          <div><p class="eyebrow">Oficinas</p><strong>Buenos Aires · Punta del Este</strong></div>
+          <div><p class="eyebrow">Horarios</p><p class="lead">Lunes a viernes, 9 a 18 h<br>Sábados con cita previa</p></div>
+        </aside>
+      </section>
+    </main>
+
+    <div id="footer-container"></div>
+  </body>
+</html>

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="AUREA Properties: una selección exclusiva de propiedades y asesoramiento inmobiliario a medida.">
+    <meta name="theme-color" content="#f3eee3">
+    <title>AUREA Properties — Espacios extraordinarios</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/main.css">
+    <script type="module" src="assets/js/components.js"></script>
+    <script type="module" src="assets/js/main.js"></script>
+  </head>
+  <body class="has-hero">
+    <div id="navbar-container"></div>
+
+    <main>
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <img class="hero-image" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=2400&amp;q=82" alt="Residencia contemporánea enmarcada por jardines y arquitectura de líneas puras" fetchpriority="high">
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Una nueva forma de habitar</p>
+          <h1 id="hero-title">Espacios para<br><em>vivir distinto.</em></h1>
+          <p class="hero-copy">Propiedades extraordinarias. Asesoramiento que entiende lo que buscás.</p>
+        </div>
+        <span class="hero-index" aria-hidden="true">BUENOS AIRES · URUGUAY</span>
+      </section>
+
+      <section class="wrap search-section" aria-label="Buscador de propiedades">
+        <form class="property-search" id="property-search">
+          <label class="field"><span>Estoy buscando</span>
+            <select class="input" name="operation"><option value="">Comprar o alquilar</option><option value="venta">Comprar</option><option value="alquiler">Alquilar</option></select></label>
+          <label class="field"><span>Tipo de propiedad</span>
+            <select class="input" name="type"><option value="">Todos los espacios</option><option value="casa">Casa</option><option value="departamento">Departamento</option><option value="campo">Campo</option></select></label>
+          <label class="field"><span>Ubicación</span>
+            <input class="input" name="location" type="search" placeholder="Barrio o ciudad"></label>
+          <button class="button button-primary" type="submit">Buscar <span aria-hidden="true">↗</span></button>
+        </form>
+      </section>
+
+      <section class="wrap section" id="propiedades" aria-labelledby="results-title" style="scroll-margin-top:5rem">
+        <div class="section-heading" data-reveal>
+          <div>
+            <p class="eyebrow" id="results-eyebrow">Selección AUREA</p>
+            <h2 class="h-lg" id="results-title">Propiedades <em>destacadas</em></h2>
+          </div>
+          <a class="text-link" id="view-all" href="#" data-route="comprar">Ver todas <span aria-hidden="true">↗</span></a>
+          <button class="link-button underline-button" id="clear-search" type="button" hidden>Limpiar búsqueda</button>
+        </div>
+        <p id="search-feedback" role="status" aria-live="polite" class="lead" style="margin-bottom:2rem"></p>
+        <div class="property-grid" id="property-grid"></div>
+      </section>
+
+      <section class="wrap section about-section" id="nosotros" aria-labelledby="about-title" style="padding-top:2rem">
+        <div class="about-image-wrap" data-reveal>
+          <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&amp;fit=crop&amp;w=1200&amp;q=82" alt="Arquitectura cálida integrada al paisaje" loading="lazy">
+          <span class="image-caption">Buenos Aires · Selección AUREA</span>
+        </div>
+        <div class="about-copy" data-reveal style="--d:120ms">
+          <p class="eyebrow">Sobre AUREA</p>
+          <h2 class="h-lg" id="about-title">Encontrar un lugar.<br><em>Sentir que es el tuyo.</em></h2>
+          <p class="lead">Creemos que elegir una propiedad es mucho más que encontrar una dirección. Es descubrir un espacio que acompaña tu manera de vivir, crecer y proyectar.</p>
+          <p class="lead">Por eso escuchamos primero. Y después, con conocimiento y sensibilidad, encontramos el lugar indicado.</p>
+          <a class="button button-ghost" href="#" data-route="nosotros">Conocé nuestra mirada <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="dark-section" id="servicios" aria-labelledby="services-title">
+        <div class="wrap section">
+          <div class="section-heading" data-reveal><div><p class="eyebrow">Acompañamiento a medida</p><h2 class="h-lg" id="services-title">Lo que hacemos, <em>con intención.</em></h2></div></div>
+          <div class="services-grid">
+            <a class="service-item" href="#" data-route="comprar" data-reveal style="--d:0ms"><span class="service-number">01</span><h3>Comprar</h3><p>Una búsqueda cuidada, guiada por tus prioridades y nuestro conocimiento del mercado.</p><span class="text-link">Explorar <span aria-hidden="true">↗</span></span></a>
+            <a class="service-item" href="#" data-route="vender" data-reveal style="--d:80ms"><span class="service-number">02</span><h3>Vender</h3><p>Una estrategia precisa para presentar y posicionar tu propiedad como merece.</p><span class="text-link">Explorar <span aria-hidden="true">↗</span></span></a>
+            <a class="service-item" href="#" data-route="alquilar" data-reveal style="--d:160ms"><span class="service-number">03</span><h3>Alquilar</h3><p>Encontramos espacios y personas que se eligen mutuamente, con tranquilidad y confianza.</p><span class="text-link">Explorar <span aria-hidden="true">↗</span></span></a>
+            <a class="service-item" href="#" data-route="tasaciones" data-reveal style="--d:240ms"><span class="service-number">04</span><h3>Tasar</h3><p>Una valuación fundamentada en datos reales del mercado y en el carácter de tu propiedad.</p><span class="text-link">Explorar <span aria-hidden="true">↗</span></span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap section" id="agentes" aria-labelledby="agents-title">
+        <div class="section-heading" data-reveal>
+          <div><p class="eyebrow">Personas, antes que propiedades</p><h2 class="h-lg" id="agents-title">Quienes te <em>acompañan.</em></h2></div>
+          <a class="text-link" href="#" data-route="nosotros">Conocé al equipo <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="agents-grid">
+          <article class="agent-card" data-reveal style="--d:0ms"><div class="img-box"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&amp;fit=crop&amp;w=700&amp;q=82" alt="Retrato de Lucía Méndez" loading="lazy"></div><h3>Lucía Méndez</h3><p>Residencial · Zona Norte</p></article>
+          <article class="agent-card" data-reveal style="--d:90ms"><div class="img-box"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=700&amp;q=82" alt="Retrato de Tomás Herrera" loading="lazy"></div><h3>Tomás Herrera</h3><p>Residencial · Ciudad</p></article>
+          <article class="agent-card" data-reveal style="--d:180ms"><div class="img-box"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&amp;fit=crop&amp;w=700&amp;q=82" alt="Retrato de Martina Costa" loading="lazy"></div><h3>Martina Costa</h3><p>Inversiones · Internacional</p></article>
+        </div>
+      </section>
+
+      <section class="sand-section" aria-labelledby="testimonial-title">
+        <div class="wrap testimonial" data-reveal>
+          <p class="eyebrow">Palabras que nos acompañan</p>
+          <h2 id="testimonial-title" class="sr-only">Testimonio</h2>
+          <blockquote>“No nos mostraron casas.<br>Nos ayudaron a encontrar <em>nuestro lugar.”</em></blockquote>
+          <p class="testimonial-author">Sofía y Martín <span>· Compra en San Isidro</span></p>
+        </div>
+      </section>
+
+      <section class="wrap section" id="contacto" aria-labelledby="contact-title">
+        <div class="contact-cta" data-reveal>
+          <div><p class="eyebrow">El próximo paso empieza acá</p><h2 id="contact-title">¿Lo pensamos <em>juntos?</em></h2></div>
+          <a class="button button-primary" href="#" data-route="contacto">Hablemos de tu próximo espacio <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <div id="footer-container"></div>
+  </body>
+</html>

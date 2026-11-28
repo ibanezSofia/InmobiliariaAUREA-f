@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explorá propiedades exclusivas en venta, seleccionadas por AUREA Properties.">
+    <meta name="theme-color" content="#f3eee3">
+    <title>Propiedades en venta | AUREA Properties</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <script type="module" src="../assets/js/components.js"></script>
+    <script type="module" src="../assets/js/listing.js"></script>
+  </head>
+  <body data-operation="venta">
+    <div id="navbar-container"></div>
+
+    <main>
+      <section class="wrap page-header">
+        <div>
+          <p class="eyebrow">Explorá nuestra colección</p>
+          <h1>Propiedades<br><em>en venta</em></h1>
+          <p class="lead">Una selección exclusiva de propiedades cuidadosamente elegidas para encontrar tu próximo hogar o inversión.</p>
+        </div>
+        <div class="page-header-image" data-reveal><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&amp;fit=crop&amp;w=1400&amp;q=82" alt="Residencia contemporánea rodeada de vegetación" fetchpriority="high"></div>
+      </section>
+      <section class="wrap" style="padding-bottom:8rem" aria-label="Búsqueda y resultados">
+        <div class="filters">
+          <label class="field"><span>Ubicación</span><input class="input" id="f-location" type="search" placeholder="Barrio o ciudad"></label>
+          <label class="field"><span>Tipo</span><select class="input" id="f-type"><option value="">Todos</option><option value="casa">Casa</option><option value="departamento">Departamento</option><option value="campo">Campo</option></select></label>
+          <label class="field"><span>Precio</span><select class="input" id="f-price"><option value="">Cualquier precio</option><option value="300000">Hasta USD 300.000</option><option value="600000">Hasta USD 600.000</option><option value="1000000">Hasta USD 1.000.000</option></select></label>
+          <label class="field"><span>Dormitorios</span><select class="input" id="f-bedrooms"><option value="">Todos</option><option value="1">1 o más</option><option value="2">2 o más</option><option value="3">3 o más</option><option value="4">4 o más</option></select></label>
+        </div>
+        <div class="results-bar">
+          <p class="results-count" aria-live="polite"><span id="results-count"></span><button class="link-button underline-button" id="clear-filters" type="button" hidden>Limpiar filtros</button></p>
+          <div class="results-tools">
+            <button class="link-button" id="fav-toggle" type="button" aria-pressed="false">Favoritos (<span id="fav-count">0</span>)</button>
+            <label>Ordenar
+              <select class="input" id="sort"><option value="recent">Más recientes</option><option value="price-asc">Menor precio</option><option value="price-desc">Mayor precio</option><option value="area">Mayor superficie</option></select></label>
+          </div>
+        </div>
+        <div class="property-grid" id="property-grid"></div>
+        <div class="empty-state" id="empty-state" role="status" hidden>
+          <h3>No encontramos propiedades con esos criterios.</h3>
+          <p>Probá con otra búsqueda o volvé a ver toda la selección.</p>
+          <button class="button button-primary" id="empty-clear" type="button">Ver todas <span aria-hidden="true">↗</span></button>
+        </div>
+      </section>
+    </main>
+
+    <div id="footer-container"></div>
+  </body>
+</html>

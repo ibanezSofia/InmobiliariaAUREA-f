@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Estimá el valor de tu propiedad con AUREA Properties.">
+    <meta name="theme-color" content="#f3eee3">
+    <title>Tasaciones | AUREA Properties</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/main.css">
+    <script type="module" src="../assets/js/components.js"></script>
+    <script type="module" src="../assets/js/tasaciones.js"></script>
+  </head>
+  <body>
+    <div id="navbar-container"></div>
+
+    <main>
+      <section class="wrap page-header">
+        <div>
+          <p class="eyebrow">Tasaciones</p>
+          <h1>Saber cuánto<br><em>vale tu lugar.</em></h1>
+          <p class="lead">Una valuación fundamentada en datos reales del mercado y en lo que hace única a tu propiedad.</p>
+        </div>
+        <div class="page-header-image" data-reveal><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&amp;fit=crop&amp;w=1400&amp;q=82" alt="Residencia contemporánea en un entorno natural" fetchpriority="high"></div>
+      </section>
+      <section class="wrap split" style="grid-template-columns:none">
+        <div class="split" style="padding:0;margin:0" >
+          <div data-reveal>
+            <p class="eyebrow">Estimación orientativa</p>
+            <h2 class="h-lg" style="margin-bottom:2.5rem">Un primer <em>número.</em></h2>
+            <form class="form-grid" id="estimate-form" style="grid-template-columns:1fr">
+              <label class="field"><span>Zona *</span><select class="input" name="zone" required><option value="" disabled selected>Seleccionar</option></select></label>
+              <label class="field"><span>Superficie cubierta · m² *</span><input class="input" type="number" name="area" min="20" inputmode="numeric" placeholder="Ej. 120" required></label>
+              <div><button class="button button-dark" type="submit">Calcular estimación <span aria-hidden="true">↗</span></button></div>
+            </form>
+            <div id="estimate-result" aria-live="polite"></div>
+          </div>
+          <div class="panel-dark" data-reveal style="--d:120ms">
+            <p class="eyebrow">Tasación profesional</p>
+            <h2>Una visita, <em>un informe.</em></h2>
+            <ul>
+              <li>Visita sin cargo de un asesor</li><li>Análisis de comparables recientes</li><li>Informe escrito en 72 horas</li><li>Sin compromiso de venta</li>
+            </ul>
+            <a class="button button-primary" href="#" data-route="contacto">Solicitar visita <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="footer-container"></div>
+  </body>
+</html>
