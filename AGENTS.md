@@ -1,6 +1,6 @@
-# figma-make-app
+# AUREA Properties
 
-React + Vite + Tailwind CSS project running inside Figma Make.
+Multi-page AUREA Properties website built with Vite and Tailwind CSS.
 
 ## Development Server
 
@@ -18,7 +18,7 @@ This is the canonical project structure. Start with task-relevant files below. O
 - `src/index.css` - Global CSS entrypoint and Tailwind CSS v4 import
 - `front/index.html` - Main HTML served by Vite (`root: front/`), with the AUREA page markup
 - `package.json` - Project dependencies and the Vite build, development, preview, and formatting scripts
-- `vite.config.ts` - Vite configuration with React, Tailwind CSS v4, and Figma Make plugins plus the `@` alias for `src`
+- `vite.config.ts` - Vite configuration with the React and Tailwind CSS v4 plugins plus the `@` alias for `src`
 - `.mise.toml` - Toolchain versions for Node.js and pnpm
 
 ## Dependencies
